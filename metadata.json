@@ -1,0 +1,6 @@
+{
+  "name": "Hyde & Seek Nurseries",
+  "description": "Redesigned landing page for Hyde & Seek Nurseries. Highlights are learning, growing, and playing in a safe, nurturing environment with parent resources, interactive fee calculators, active schedule timelines, and virtual tours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
